@@ -1,8 +1,6 @@
 import { afterNextRender, Component, DestroyRef, inject, signal } from '@angular/core';
+import { loadAll } from '@tsparticles/all';
 import { Container, ISourceOptions, tsParticles } from '@tsparticles/engine';
-import { loadExternalParallaxInteraction } from '@tsparticles/interaction-external-parallax';
-import { loadTextShape } from '@tsparticles/shape-text';
-import { loadFull } from 'tsparticles';
 import ParticlesConfig from './bg-particles.config.json';
 
 @Component({
@@ -19,12 +17,10 @@ export class BgParticles {
   private container: Container | undefined;
 
   //TODO: add ts particles with imported json config
-  //
+
   constructor() {
     afterNextRender(async () => {
-      await loadFull(tsParticles);
-      await loadTextShape(tsParticles);
-      await loadExternalParallaxInteraction(tsParticles);
+      await loadAll(tsParticles);
       this.container = await tsParticles.load({
         id: this.particleContainerId(),
         options: this.options,

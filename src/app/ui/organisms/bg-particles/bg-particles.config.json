@@ -10,7 +10,7 @@
   },
   "background": {
     "color": {
-      "value": "#f7f7f7"
+      "value": "#111"
     }
   },
   "interactivity": {
@@ -49,10 +49,10 @@
       "enable": false
     },
     "color": {
-      "value": "#111111"
+      "value": "#f00"
     },
     "opacity": {
-      "value": 1
+      "value": 0.5
     },
     "size": {
       "value": 18
