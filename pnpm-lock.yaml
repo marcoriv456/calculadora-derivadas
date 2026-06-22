@@ -26,24 +26,18 @@ importers:
       '@angular/router':
         specifier: ^21.2.0
         version: 21.2.17(@angular/common@21.2.17(@angular/core@21.2.17(@angular/compiler@21.2.17)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@21.2.17(@angular/compiler@21.2.17)(rxjs@7.8.2))(@angular/platform-browser@21.2.17(@angular/common@21.2.17(@angular/core@21.2.17(@angular/compiler@21.2.17)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@21.2.17(@angular/compiler@21.2.17)(rxjs@7.8.2)))(rxjs@7.8.2)
+      '@tsparticles/all':
+        specifier: ^4.2.1
+        version: 4.2.1(@tsparticles/fractal-noise@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/perlin-noise@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/simplex-noise@4.2.1)
       '@tsparticles/engine':
         specifier: ^4.2.1
         version: 4.2.1
-      '@tsparticles/interaction-external-parallax':
-        specifier: ^4.2.1
-        version: 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
-      '@tsparticles/shape-text':
-        specifier: ^4.2.1
-        version: 4.2.1(@tsparticles/engine@4.2.1)
       rxjs:
         specifier: ~7.8.0
         version: 7.8.2
       tslib:
         specifier: ^2.3.0
         version: 2.8.1
-      tsparticles:
-        specifier: ^4.2.1
-        version: 4.2.1(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
     devDependencies:
       '@angular/build':
         specifier: ^21.2.2
@@ -1426,6 +1420,9 @@ packages:
   '@tailwindcss/postcss@4.3.1':
     resolution: {integrity: sha512-dNJuNbdEJT/SWRuXTYP1WSamelsz3ztkUsdtWQPjrexysrTpaEPM40P/71knXiXLYEojqPOEGitVLLpPMS5T6A==}
 
+  '@tsparticles/all@4.2.1':
+    resolution: {integrity: sha512-FTRyEPw7LB7HUQxd8d6zMBJjn3/zF4nPvwnQSM0kp1f1wb/a9QMeXj+ISTgk8R7BA6G7Pff3DYUtoqxTgm90xA==}
+
   '@tsparticles/animation-utils@4.2.1':
     resolution: {integrity: sha512-7y2d7Q0lFo2qzst3Pz7mxp4bJUVwX/n3uMpHjGtn4jzY5wHGl/mb+uD2+Ed8Z8D0LlQ4SyB64BEH5K6W9jgVnw==}
     peerDependencies:
@@ -1439,8 +1436,36 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/effect-bubble@4.2.1':
+    resolution: {integrity: sha512-MC/N8usypxB61qcP9SxQt6iLI3xIbuW2z7/lmRndrfMk67a7re0PQYIshw60ZlHdiA01+XFbcX0jEKt11ZZt4Q==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-filter@4.2.1':
+    resolution: {integrity: sha512-DhlIdWDL5IoSlUGxxCPI3CUJFuaFPEUWn4zi0GtwZJl0aso0mVSn7mOjcCGfIMw9XG8lhPsHRorHrUY7k432lg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-particles@4.2.1':
+    resolution: {integrity: sha512-MZ7r6QdTZr6+hS1l4ZUUgyFrUYuacOjlxyCPRDThlwZ7csyzxWscPzOISzalF2RTRTz2uk4CWUiG6Ul1kfgMSA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-shadow@4.2.1':
+    resolution: {integrity: sha512-1EKUvX8R/5Ygl4CBuNzOyKESrpK5sbIC9ApsCfJr5car0pGstDU/fPOcmnFre0fS7AHdL7LWcZCvc3I0XGYyEw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-trail@4.2.1':
+    resolution: {integrity: sha512-hNiIRgieB3jCUE2RHIyL8v4yo+KpURZ/iv0Wj9w84YfHVLPgqKMxoSuQP5DnCM7TlrcfIbrc2TlIyyqxCllk1w==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/engine@4.2.1':
     resolution: {integrity: sha512-OXNAG4MxgIaLQ6rzXdfmLRLAv7V0pHdh+yfHOSNQDYw4eCqT4vjh9ZAMJaogagU9Pd4xTLq9BjVsZNyjUh4KqA==}
+
+  '@tsparticles/fractal-noise@4.2.1':
+    resolution: {integrity: sha512-qmGJINQHp9AkoDjvJc7KyRs4OhoSo7hWvdg9KC+WalTiIC7Mmdq6swp2c49zjtIr7qyvx1PreEzH6JmaYU6sLQ==}
 
   '@tsparticles/interaction-external-attract@4.2.1':
     resolution: {integrity: sha512-PDG20KoCM5gP3jWPv1DprvckyvK0t8H+1578aE5N+0jhNU9M60e4mMPM8PeHdxnfOyywb/YLTxCN7n1x0ApT8g==}
@@ -1456,6 +1481,12 @@ packages:
 
   '@tsparticles/interaction-external-bubble@4.2.1':
     resolution: {integrity: sha512-iOmcQxqriaOTXMxVaoGGVPa0BAYiEh+K6h4knQO4TklyigdF8XT6Lfqsar6BmbtACoxIqXmEHWSXkHrCQFG52A==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1
+
+  '@tsparticles/interaction-external-cannon@4.2.1':
+    resolution: {integrity: sha512-pJbw4TDE08n1GjMPsqkQeo8f7o/nJ7hA/11J2AX2WVyzCG/qmXgoYiI8tne0km4Mi0HVpTq9NCfcsqi+PLc/4A==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1
@@ -1490,8 +1521,20 @@ packages:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1
 
+  '@tsparticles/interaction-external-particle@4.2.1':
+    resolution: {integrity: sha512-4D/8ELQoPjZWZwC1aAUnfCwGo5R0ALK11gvFVlAWz0X1C+39iolZXwIAKuIWTWsOsU8n8odJIrm2dMSlrod3VA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1
+
   '@tsparticles/interaction-external-pause@4.2.1':
     resolution: {integrity: sha512-PaXPOc5MgOIP728t+hAO+USp5lHWGWPdmiMPIcp/tk3peYGqwAh4sXMT+LW2xAEizR4SB1I6hnb9dnlIl8Gc8Q==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1
+
+  '@tsparticles/interaction-external-pop@4.2.1':
+    resolution: {integrity: sha512-CPDD+y6AcVZSsjXDWOyF691hOprqkFf+Zm0BX6kF04TXPDAcidxpuavVNbPcyhpEOGUxT8gvKNeunCMwC+RXxw==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1
@@ -1526,6 +1569,12 @@ packages:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1
 
+  '@tsparticles/interaction-light@4.2.1':
+    resolution: {integrity: sha512-ao37z5YJfr++uz6gszHRw7orblbD1OKoVekUEQv55Ktl0Q2tAkyj/OsR/wpHXZ/L6KkcOTyv4k79oP6gwSAxfw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1
+
   '@tsparticles/interaction-particles-attract@4.2.1':
     resolution: {integrity: sha512-H9J0NDjcohg3bYBvnXzG952bvUyv+gibQ/Z9eNIiORX+BiRvNFhLmcxfZDiOxEOPvjfn3NuJU38PWJjBSN4+bQ==}
     peerDependencies:
@@ -1544,6 +1593,117 @@ packages:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1
 
+  '@tsparticles/interaction-particles-repulse@4.2.1':
+    resolution: {integrity: sha512-aaShEgTI3hHOZgNmKbv3aI4mL6WZShefqbjXr4y6nQm2oFDXbWU2MBEGDOrkBnaGS64v1qwU8GqQP//musdiZg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1
+
+  '@tsparticles/noise-field@4.2.1':
+    resolution: {integrity: sha512-xpkQBFwi/cEQQg7EsiAdq8fiLGDIhnuV8HFhjX5+xqy27u0LD9eNGDlLmpr6qpG12WsiQ8RoN2SA7j6lv2UD6Q==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-branches@4.2.1':
+    resolution: {integrity: sha512-s5Jfnal/fPOqhJR050K1A2AsKGShlclir+sV8CYyv/GZ+O2pDBWk7WwFypWyblc/qCEab9kFWsTVxZEvGqkJJw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-brownian@4.2.1':
+    resolution: {integrity: sha512-nw2y263d6Mqmc915HonhJzNDorjF7DcwB/9uFwEdU2LbAoMbYQhdPHSzwefgiHXU+J7yIPCO++phqMlDzqJ8CA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-curl-noise@4.2.1':
+    resolution: {integrity: sha512-JRC0oj1tHKMi3Cd6VrK60XMZ4lWdQCFZI602PlqagmLuAyPJGIHNPNIgprJjB6cD4dfyc+NCBfRJwwZiU3erKg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+      '@tsparticles/simplex-noise': 4.2.1
+
+  '@tsparticles/path-curves@4.2.1':
+    resolution: {integrity: sha512-aCIRlICXbxhciFB+TLJ3Y54hkCxPXgM7R8FQ6oxr5tg3xOJzIhm9hxlpKmh9NYGg/4EoNSzpBaXkvniLXPYAqw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-fractal-noise@4.2.1':
+    resolution: {integrity: sha512-E8iqYRP42rf1PCSKzYGMmgNcO2LSzkn1XwxKFXprLYTE6GJb0oQUiG8H/nNAyvOJ0tK20kNmXk2Eqd/ZY49LrA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/fractal-noise': 4.2.1
+      '@tsparticles/noise-field': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-grid@4.2.1':
+    resolution: {integrity: sha512-gsdpNMApK//WfEFxL6Njc9xTpFNtsaVc/5seqZFbTbQEoJ1490blgtJNkSW9d9z+bNNn84wML2wFVX25c17WKg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-levy@4.2.1':
+    resolution: {integrity: sha512-TZWnwG0Pr7EBnwkJfQCeWvoDEHImB5M3yf5FY1LR4Yu8QVWueP8zdz01ftPBrgvSOO4wsnNc0zYACijYxv11BQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-perlin-noise@4.2.1':
+    resolution: {integrity: sha512-kiMBwmOUZHsLkx1QnMwwvYCBVfiJdMhXakV4h8mPfLg4GkHiCk9Tv9tjpG5iuN1iuYYCl8cClNchlKQgRY4s0A==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/noise-field': 4.2.1
+      '@tsparticles/perlin-noise': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-polygon@4.2.1':
+    resolution: {integrity: sha512-SYHy+BcTlIZAaPDez6haPLCMtlvsqFcR14DCN71HG5fKmj8uRWf/YddM7wv/tZrtNPeD2zhDP8TstQx1ggfVnQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-random@4.2.1':
+    resolution: {integrity: sha512-342vvSh7Ae2lrnpyqf715Ea4qZwLHjfhsw/G7ZThAr3dZ+9GaC8xhmq3UwIJsgQW+vLGCJJ9g79u6oaKRP+8gA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-simplex-noise@4.2.1':
+    resolution: {integrity: sha512-A+gOeWZJJ705akTwQFtwR6F0+x82L8Xds+Iq6KqPVt0r6W+ha9TaXGVcVpOaYayXYcvT2d2QFA09IjLaCG3kdQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/noise-field': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+      '@tsparticles/simplex-noise': 4.2.1
+
+  '@tsparticles/path-spiral@4.2.1':
+    resolution: {integrity: sha512-3eM+H0c6SSpKyuRCi6tz9aun+wx8mh2ITltm7RhQUlt9tgolm/WfYInRflkJ2IPm8u5ulRffO3u/HYuZChlpRw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-svg@4.2.1':
+    resolution: {integrity: sha512-dPZQG0gt1awOfKtWR3v7iRTthJpVQufywUxmGuG4HCqypG6Svhqfh8Unf5PG56URoNa0afFvfQcmhsN65x7twg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/path-utils@4.2.1':
+    resolution: {integrity: sha512-hn2PCtVkfpi8BNLILeEdZugIs2d+yAKkoJ+cD9n+hcF1IG4b9oOFfjoXNcGLybNWavBBdy330GgMdpmD/FGIiw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/path-zig-zag@4.2.1':
+    resolution: {integrity: sha512-VTI9npL4aVuLDXpSqITeyVlZZeEo2J7EROis/CNmEfpaJODYy4Ov2H/vuwN8OzFcPq4EhJBB8HZIvBWNaIdyQQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1
+
+  '@tsparticles/perlin-noise@4.2.1':
+    resolution: {integrity: sha512-e4nPUCobI5gaVP0/5uAJz/uFAwYcZoNmVjDOfuOdkd9UAGFsVePLA4jl2nI/z/3M4k2R0eNDnqQMeSLPPY7n0A==}
+
   '@tsparticles/plugin-absorbers@4.2.1':
     resolution: {integrity: sha512-TKNDOaU+aUyIrAjW8Gf08RKrjc9eUnq+wJj5vQhjBVSDOj81jMtBg2POMEEmc2aE+rH6b35UpbjHbJ0bmkTMOw==}
     peerDependencies:
@@ -1553,8 +1713,58 @@ packages:
       '@tsparticles/plugin-interactivity':
         optional: true
 
+  '@tsparticles/plugin-background-mask@4.2.1':
+    resolution: {integrity: sha512-Ahl31hFYBRLbKBroKEMebkKX7l9jP/VpAT363Cd33XhTvKSgu+h2LQdh2eD/ubmxDbs4WZHUe62Lk8+lyK8BkQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/plugin-blend@4.2.1':
     resolution: {integrity: sha512-XFLyXGqvacqSlifkczHspiWUglpTnhVOp6oztA7zN0tt5YUG8q9fB1r5378mm4NmgRyyoiWrqix6S21P5azS5g==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-canvas-mask@4.2.1':
+    resolution: {integrity: sha512-bTdnd+Tq/ZVI6yWeHgVrwgZN7WTM3pmLu0qfjYtorgK5D6g/LQT0OutNianPAM3Y+4bWzLfRtIC13VsamSU6TA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-back@4.2.1':
+    resolution: {integrity: sha512-C5vekZasR3SfQYoYS68dTVl2RgbgGs8IHaFA0rYBatnzQrP5vOBpUTmSOrw/cI5b/mius+L0zyYciUe7S78Ktg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-bounce@4.2.1':
+    resolution: {integrity: sha512-L4wWp/n+0ZhlWy6Smb8hUUUebH4cX32pxYJJl2/Z0EDmxJYbKFYYFnX4SACRTJ1ojSqzPCtLhyhwz6BIssPqgQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-circ@4.2.1':
+    resolution: {integrity: sha512-BwUvuxKig3wPKf77CEt/poCIFLRshBQcskVtbLBb5SHMEEFLTlWl8sHA5aZZUGWZFGBDfXbAtWFol4aebSLrSg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-cubic@4.2.1':
+    resolution: {integrity: sha512-sved/GTFNTey+Pf3aeni+sO49CgK2hOEHzKkRu/YfUfW8Bqd3XnmNtxYUcn6EIl2uUGtPOrWMkAGyAQG2QPT6w==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-elastic@4.2.1':
+    resolution: {integrity: sha512-7vgYTeO29lbEzyWlszopoKkgiY97/axGbAki/NEloot6yfInMvB+cyN8YcGNihpdnQd9OdEqgZ+Rz6fAF1PIag==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-expo@4.2.1':
+    resolution: {integrity: sha512-qZqBKOqmEAmqa3jJMSZVm4xxLolQz3QRerzm2VOVUf5fBI90cHQhIwiTjFKlhpEGy9bx3SXKnQ07GPmJWuCW/Q==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-gaussian@4.2.1':
+    resolution: {integrity: sha512-aF160JIDA4Ckkxh/BAGUoOgKjZ4QaD2ciEHNP0GjUonXl849BJT2ulV/7xMeFQtszQwkxCOSmwYKJcJ2DrjKMg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-linear@4.2.1':
+    resolution: {integrity: sha512-JZp10wXCKrH73iG5vNnt+FjXRLnZ4F3lvgvHZ6J6cpYsfL5H3mw6oGmsrENg4naRqaoMY10zlsu/wQQyTQ3pSg==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -1563,8 +1773,51 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/plugin-easing-quart@4.2.1':
+    resolution: {integrity: sha512-26XwMvWMEe55ektTjLBSd9kSl7/i+NOE4821xeM/hbtmSe/lmwzFqChTRMXUNN4EDnnUGKczF0dmBmrX91i5ZA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-quint@4.2.1':
+    resolution: {integrity: sha512-SO9MeVg1bcImnWm+DqAcRQXhBK7rPB/bv1CZi+YpZOI+SkFmv9/UuUZmADreHskU2rw0oFb7wukbIGDc5EbmFA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-sigmoid@4.2.1':
+    resolution: {integrity: sha512-q+APwdgDo7/P0OpxKRg6f0rXFMllkLken9Qjw1fcIc/5FFmgFFlIV81JFzMPdflu/TpVjovIbrVNyrcTfdqQoQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-sine@4.2.1':
+    resolution: {integrity: sha512-zFZOqV2nQGmlCwt9mlDMhKEV2Yh7zqRHCPOS8zZk+3e3zkwyvBV+ljzxxdoiAXXW/zJBs7OvZUtZmYD8lWCvsA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-smoothstep@4.2.1':
+    resolution: {integrity: sha512-fnFDSR50LRl+GhwOp9vhvcnNW1VizGAsh6mPNPA59xffKfG4yUNGOFHmgYc90QdIRmQEZp9Ilq1KQPsysweuWQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-emitters-shape-canvas@4.2.1':
+    resolution: {integrity: sha512-GewePndPDJ2HQCiN9vTf8SFVm/BoJ7DC4BZgS8nD/dMsu9usu5H+EVTkLQk1J2WEdz7UNG/Zm+R3JvArgcju+w==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-emitters': 4.2.1
+
   '@tsparticles/plugin-emitters-shape-circle@4.2.1':
     resolution: {integrity: sha512-sfhzKFs9AGps2XNUJ7MRXs7k1qBnbKhRkcXZxFUjkuOj9JFySUzr/NsEHif0H9Gh/vLReHzVN5LcvBGW4gxOtQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-emitters': 4.2.1
+
+  '@tsparticles/plugin-emitters-shape-path@4.2.1':
+    resolution: {integrity: sha512-obz20JIZfwC1JLPdkn6U3SPuD7vEwMRUE7YbwJc48x7z5IjvR4cd2GciFeXg9qGQ8t5WXmL6kdb4SBDeMrH2sQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-emitters': 4.2.1
+
+  '@tsparticles/plugin-emitters-shape-polygon@4.2.1':
+    resolution: {integrity: sha512-aV6XuaM3U69eVEado1S7nlkUtwh60o2AGBtv8/L1l+oYZbojRRnAUXlzeaC/9jLO8OenKKiWlLePLi3oYggeoA==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-emitters': 4.2.1
@@ -1584,6 +1837,21 @@ packages:
       '@tsparticles/plugin-interactivity':
         optional: true
 
+  '@tsparticles/plugin-export-image@4.2.1':
+    resolution: {integrity: sha512-ntQ6PU+6WztoOhos9fgd/zC9uUUFi9A2zz48aD5N++ZMvRf5cWGpSgHhzFWTxiO4VSxDGZcmt0dM0NEW4vYVeA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-export-json@4.2.1':
+    resolution: {integrity: sha512-16w/JMiSh491GGUYDtANjmWLCQMVDnQ5yHKVyen5AMFhMD+sXOd4bk9sDxMQeRwZ88mdumSM0qKht+SLRD0I6w==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-export-video@4.2.1':
+    resolution: {integrity: sha512-e2Ul4TMoyatvpJFeVnHZfHryT4Sg772pzOD7p2Tb43ab5KkFv7X34onTggbPbaI3qg9x/qc02s9ycblZSfmd9A==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/plugin-hex-color@4.2.1':
     resolution: {integrity: sha512-ryfduhYaH6eZ457axO7dZaGoyW2T/+AadeIhURHP9LvhBlpHpATaWKYowMSsq1+j6qq4hq5wNkE2UX1Xpe2elw==}
     peerDependencies:
@@ -1594,8 +1862,44 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/plugin-hsv-color@4.2.1':
+    resolution: {integrity: sha512-BY03wyTo1/UR6shiQnVtaWc05OVZJSI1jd2YOzU0dIxuNLS9saSRUU2GPMdsZxTZZAWSheHtVx9VDBTInouLWA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-hwb-color@4.2.1':
+    resolution: {integrity: sha512-8bMQk9ivHfqPbmrYJPUlqxA+v/+log1aTo+7DFDvn+/b9+WczENTO0eQjgRky+c35UAQaiiS2XE6e6+97B0gzw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-infection@4.2.1':
+    resolution: {integrity: sha512-WFnN1Q1n7+io5wZ/v0+M4OOFz3RfrOiuDtqlR1kX/opDiA9R5AgKsb8rKMrWjlkPP5uKMnsjDrmAip7q5IDRlA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1
+
   '@tsparticles/plugin-interactivity@4.2.1':
     resolution: {integrity: sha512-1mCvc/OOKNpqE1IOzOgalT27HrZQgMs2bUHs0D9IRPvqejEP675BWfQA6AMRbVZX2CuIAMh+YUa2WcVYlDSuvA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-lab-color@4.2.1':
+    resolution: {integrity: sha512-NpptVazPvUzR97gXbGdQECkZMLGPMcKUTtQXdlI/tCqeo4pZLheZrEF42YiDnv8lRHZOG1UL+msrbo0Ywq3r7A==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-lch-color@4.2.1':
+    resolution: {integrity: sha512-guSb+9GcQo6ZGUZyDg/fp5uo/uY9iTBp95gdZfTmu5iVT/ytd+k9Ak1K4BCRGd/dxGvdLKDE/8NBVUJ91gKWvw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-manual-particles@4.2.1':
+    resolution: {integrity: sha512-Z+q4SW6bjFiKFb1aDX5wwugGElYQluhMbcx+ZHbgtixb/hlUoaiFmW17To9SO5/nhultPIFW/n21NfNzVKYDNQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-motion@4.2.1':
+    resolution: {integrity: sha512-Uej4mJH95I2inVKxn0YSnA3B6R6Nr0vF3KZZIhu/8daEUrU2BHmfJJn4VUsT2XJkmS5B6Qm55FG5VS8WmLml4Q==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -1604,8 +1908,68 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/plugin-named-color@4.2.1':
+    resolution: {integrity: sha512-Hjqx+QSR9dSoi61ibV2EQHGESHz3QNpw9acbpB2QiP5SFMt/O12WH7TQiW2JVziETLHWlLLy9Kj2yAxLDhtI1Q==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-oklab-color@4.2.1':
+    resolution: {integrity: sha512-7UobspkY3wDj5LsF24tk9sI7mHgU3S5JAFmDGIJxvD5nYuBDEUVkqw76xgSyldxsk1HeCu9abCNFBsya/eDN0Q==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-oklch-color@4.2.1':
+    resolution: {integrity: sha512-Ym3Ur95CF2ehQDIY03kqJbSMS/pxXFHcO3vaMFRsjgeiv8CagDzpsVQVa451wtCymad9ssJdl9dLij/EVK7naQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-poisson-disc@4.2.1':
+    resolution: {integrity: sha512-TGZBcsJFti5d0rE5rieFkcXZJhqpAVsBJDtI5C7a8jp+nlX1yPPxXLHQZhw/OvM819ZQhY14Y551nwQAt5I87g==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-polygon-mask@4.2.1':
+    resolution: {integrity: sha512-LmPSJ785/RhNLws1iS3ir4DlCC0swsjv+5nONFgaNliY5mYCDalWaZxpaNSC0Fy8jlxP5LRjWT3NzgqOdzC1Og==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-responsive@4.2.1':
+    resolution: {integrity: sha512-Mi02qUMKKy+YaWg4KaXrwm5midhElWPiSn6icq5FegAL4qr7M8NfqRSPq4mY2Ok0MJYLI4GMDuJRrEzjgqfWRw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/plugin-rgb-color@4.2.1':
     resolution: {integrity: sha512-qoS/4H4/SfwbWkfXI2J172R4AHhia8C6fgvIa6THEaakKH0KlAwfJf6pTz0P8STSHCbOvBfbJ59SqRD+4rshHQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-sounds@4.2.1':
+    resolution: {integrity: sha512-5PsN5gJ54PMBR/gN33ZvYHb/reLgpphblCRIZH5KJlDWpvijuORsY5JzvEY8KibwBqHRDBUu4/gMtUSG4TgEZA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-themes@4.2.1':
+    resolution: {integrity: sha512-8o3ydI1iRjk73RHCC4zLdJX8uMUKavh6bo3bJrZRsIhSwagSi3FGQUTzVuvWHktiEO5YsEmuI6uHhXQo0Oa9nA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-trail@4.2.1':
+    resolution: {integrity: sha512-GwK6p2etCoTfdBaeZZy5ETq+b0042XENE3zOPzLc+hPGNCsStr4Emv9JGnM+7edvbMNZesq3I4uEejK6uQI4dg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-zoom@4.2.1':
+    resolution: {integrity: sha512-go5flSdtoX3Z4E0kq5f53StnPPOg2OLxgx0mgNPSEOmX+WV5XnR9YqAyxiG2NIkjpZ8jbzLFXrHkH5tvaNmZKQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-arrow@4.2.1':
+    resolution: {integrity: sha512-TuhYEqi7dxADo7dt5pRziex62lLgUHAQxTcLPYaYs0QAcUtxvdyqe44tFVXkkiJMHxThO7Wjm1I6uZbFW6Qc4A==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-cards@4.2.1':
+    resolution: {integrity: sha512-etgXGmaq4be1zDyIOIKDeT6AtrWagpyfnJR3AkirUB29Wva26oUkqQl2x+k1Docakl5lGNQhRavXujLxrEr9wg==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -1614,8 +1978,18 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/shape-cog@4.2.1':
+    resolution: {integrity: sha512-q1PrdN9sZy9rJ8ydazfrZm58Nj/oQtD3jQsvw5Og4T7PIG6y/K2K3az+koiy8HK0Q+nrD7QTCeHKwR5TPRuM/Q==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/shape-emoji@4.2.1':
     resolution: {integrity: sha512-HhSRTbhLxA4Kt2vMvTo5DCzxz4t7gC3cdVdv1YbltN2XM1c+B4HbxWddYUwLhYYL/tB6+GdLPXGb8rbUJO/l/w==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-heart@4.2.1':
+    resolution: {integrity: sha512-tARb0g6ZATA/AGv61zoaqmGOqHNeduk/SO/qQXHMUiPQL7845xnyoJx35uEieeyHH+4K0BHTVZU5akRvNBt90Q==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -1624,8 +1998,23 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/shape-infinity@4.2.1':
+    resolution: {integrity: sha512-VwilRh61WfUhNmphajklElwgcNWk57BgNM5c25BHMn/k3ga1R0ZnbzhxeqflcZEDhNpi/qsuAHoYBkx9UMZl7A==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/shape-line@4.2.1':
     resolution: {integrity: sha512-JmL1azNfu3FTKdGchtezNzNXnFDvRV9L0eEbWBJ+R5SFxIYOfU8WwMQCb9mUt02aymHe6tt+Ws/Ta4PaMhYvrA==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-matrix@4.2.1':
+    resolution: {integrity: sha512-DEp/FcjyyElECt8Ocp64ufh8q8ZqnpAn5JjHN5hI2x4twPpOp65feARQGqHtYoLaQloDHB3V5eT/5yXIaFOAkw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-path@4.2.1':
+    resolution: {integrity: sha512-BMaRzmkio/d5KYuuwIv6TbQ6zZJUGwq5itOU9KnMu3EnfD4eHu2n/I94TAW5dTIlbR5GdZPGGV9mWlYWU6R7Ew==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -1634,8 +2023,33 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/shape-ribbon@4.2.1':
+    resolution: {integrity: sha512-VAF4e77byi43/2w5HXBbY97CTKVcz1F2uRBKnQahKWCfzZ0Phcw11PPhZIypo7+fZrEo0MBIakC/7z/gwTT3Hw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-rounded-polygon@4.2.1':
+    resolution: {integrity: sha512-BZ4bjkiDOZBWfKRTAEY5APCrPTaJrz9NGAwQqA+O054KqTLPHgXusmnrL/IQEpWupKkzzKeEETAJKk+Ohjt/Qg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-rounded-rect@4.2.1':
+    resolution: {integrity: sha512-iq5HNNhGqfVku29Tk/BH3VCw1/Bl7KDnz9jiB8NnSy/SSWCs2IH6+hqCy5HQLMEt5Pt4XTahQubyn5DW60wcbw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-spiral@4.2.1':
+    resolution: {integrity: sha512-WSz1NCPYEVF/pohZreEZH29kG251J1fWpLfPLqlQpmKjt3ky0+XvqVk3UPVgH3GDJuvAZv6RTf97P/IBm3hmdg==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/shape-square@4.2.1':
     resolution: {integrity: sha512-6DW+GcK5gX+xvSQhLiG+D7oVzf8BHfFKqJi04Zfw4YFjBHDIn+EfekbdZeHzsPghCgDVXM03RS0exxatIuqogw==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-squircle@4.2.1':
+    resolution: {integrity: sha512-fFhoe9wQ4edXXrfRgcXEyABkmTEPOBl3fSTe3DLECzCPl5te6s1Nvf+nNA7g3UKMMrMIvp92KHu1NSkcfCS0NA==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -1649,11 +2063,22 @@ packages:
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/simplex-noise@4.2.1':
+    resolution: {integrity: sha512-kC9ILZbTD4DfxgqD0GCJCuDNBfsbdcqS/q9U8sV1byEfoYCfdAyUIeMdxna0Tb8i8nyb+2jyM6sys+WlgaOlTQ==}
+
   '@tsparticles/slim@4.2.1':
     resolution: {integrity: sha512-pwbfInQqdXkNaQMmDXU3nPukh9KL5yJ2hWHqtPSAqFH5AlGweLCoGhTrJRPFa0jQGM3vZR4MVWj2tf1NNQYmNQ==}
 
+  '@tsparticles/smooth-value-noise@4.2.1':
+    resolution: {integrity: sha512-yfF2ocb+3dJ1GJ2aMheL+Xey+sjhUoGFzmz6jWdI9MZ+/k2KVGd9l0ly9zIFV8T9nLtsl1JeUWU7i+J+VZEX8g==}
+
   '@tsparticles/updater-destroy@4.2.1':
     resolution: {integrity: sha512-NlJf7KUP9WTu8pQG2+e0GfpVKp8rEr6p8rBOnqwWm2EhA13UoJOVBrRyjLCbtmxDqvbOB14RfdZeOfkwKru7UQ==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/updater-gradient@4.2.1':
+    resolution: {integrity: sha512-XLfeXyn+15hOQEPSw03vCsaT4Wodnqg3R04c5D/2MkjgLAQa6LbIMO+YpQuO/cQ1nRBCFzIqSf/5Qk6Cwdre5w==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -1664,6 +2089,11 @@ packages:
 
   '@tsparticles/updater-opacity@4.2.1':
     resolution: {integrity: sha512-Iq0F7CbrRFeTyjxZfrGQDP1XvMowK5P3N11iwUyaMZ+3gq54ORuN07Y7CvRLY2b6PQn/3OoMIVWb3jBzBrr69A==}
+    peerDependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/updater-orbit@4.2.1':
+    resolution: {integrity: sha512-yf0hBDK6PyHQ54jrVtC0mH15ivWeHYklCF659V65loH4tAVujOtjoV5jAA8EqdKfkqDswmPd4zHPJux6NxhSyw==}
     peerDependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -4333,6 +4763,95 @@ snapshots:
       postcss: 8.5.15
       tailwindcss: 4.3.1
 
+  '@tsparticles/all@4.2.1(@tsparticles/fractal-noise@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/perlin-noise@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/simplex-noise@4.2.1)':
+    dependencies:
+      '@tsparticles/effect-bubble': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/effect-filter': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/effect-particles': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/effect-shadow': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/effect-trail': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/interaction-external-cannon': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/interaction-external-particle': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/interaction-external-pop': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/interaction-light': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/interaction-particles-repulse': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-branches': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-brownian': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-curl-noise': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/simplex-noise@4.2.1)
+      '@tsparticles/path-curves': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-fractal-noise': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/fractal-noise@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-grid': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-levy': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-perlin-noise': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/perlin-noise@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-polygon': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-random': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-simplex-noise': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/simplex-noise@4.2.1)
+      '@tsparticles/path-spiral': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-svg': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/path-zig-zag': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/plugin-background-mask': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-canvas-mask': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-back': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-bounce': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-circ': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-cubic': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-elastic': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-expo': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-gaussian': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-linear': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-quart': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-quint': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-sigmoid': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-sine': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-easing-smoothstep': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-emitters-shape-canvas': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))
+      '@tsparticles/plugin-emitters-shape-path': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))
+      '@tsparticles/plugin-emitters-shape-polygon': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))
+      '@tsparticles/plugin-export-image': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-export-json': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-export-video': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-hsv-color': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-hwb-color': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-infection': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/plugin-lab-color': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-lch-color': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-manual-particles': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-motion': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-named-color': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-oklab-color': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-oklch-color': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-poisson-disc': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-polygon-mask': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-responsive': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-sounds': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-themes': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-trail': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/plugin-zoom': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-arrow': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-cards': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-cog': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-heart': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-infinity': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-matrix': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-path': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-ribbon': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-rounded-polygon': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-rounded-rect': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-spiral': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/shape-squircle': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/updater-gradient': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/updater-orbit': 4.2.1(@tsparticles/engine@4.2.1)
+      tsparticles: 4.2.1(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+    transitivePeerDependencies:
+      - '@tsparticles/fractal-noise'
+      - '@tsparticles/noise-field'
+      - '@tsparticles/perlin-noise'
+      - '@tsparticles/plugin-emitters'
+      - '@tsparticles/plugin-interactivity'
+      - '@tsparticles/plugin-move'
+      - '@tsparticles/simplex-noise'
+
   '@tsparticles/animation-utils@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
@@ -4355,7 +4874,31 @@ snapshots:
     dependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/effect-bubble@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-filter@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-particles@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-shadow@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/effect-trail@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/engine@4.2.1': {}
+
+  '@tsparticles/fractal-noise@4.2.1':
+    dependencies:
+      '@tsparticles/smooth-value-noise': 4.2.1
 
   '@tsparticles/interaction-external-attract@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
     dependencies:
@@ -4368,6 +4911,11 @@ snapshots:
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
 
   '@tsparticles/interaction-external-bubble@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/interaction-external-cannon@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
     dependencies:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
@@ -4399,7 +4947,17 @@ snapshots:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
 
+  '@tsparticles/interaction-external-particle@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
+
   '@tsparticles/interaction-external-pause@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/interaction-external-pop@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
     dependencies:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
@@ -4429,6 +4987,11 @@ snapshots:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
 
+  '@tsparticles/interaction-light@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
+
   '@tsparticles/interaction-particles-attract@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
     dependencies:
       '@tsparticles/engine': 4.2.1
@@ -4445,13 +5008,147 @@ snapshots:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
 
+  '@tsparticles/interaction-particles-repulse@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-branches@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-brownian@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-curl-noise@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/simplex-noise@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/simplex-noise': 4.2.1
+
+  '@tsparticles/path-curves@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-fractal-noise@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/fractal-noise@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/fractal-noise': 4.2.1
+      '@tsparticles/noise-field': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-grid@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-levy@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-perlin-noise@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/perlin-noise@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/noise-field': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/perlin-noise': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-polygon@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-random@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-simplex-noise@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/noise-field@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1)))(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))(@tsparticles/simplex-noise@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/noise-field': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/simplex-noise': 4.2.1
+
+  '@tsparticles/path-spiral@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-svg@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/path-utils@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/path-zig-zag@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-move@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-move': 4.2.1(@tsparticles/engine@4.2.1)
+
+  '@tsparticles/perlin-noise@4.2.1': {}
+
   '@tsparticles/plugin-absorbers@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
     dependencies:
       '@tsparticles/engine': 4.2.1
     optionalDependencies:
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
 
+  '@tsparticles/plugin-background-mask@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/plugin-blend@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-canvas-mask@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/canvas-utils': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-back@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-bounce@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-circ@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-cubic@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-elastic@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-expo@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-gaussian@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-linear@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -4459,7 +5156,43 @@ snapshots:
     dependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/plugin-easing-quart@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-quint@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-sigmoid@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-sine@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-easing-smoothstep@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-emitters-shape-canvas@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))':
+    dependencies:
+      '@tsparticles/canvas-utils': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-emitters': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+
   '@tsparticles/plugin-emitters-shape-circle@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-emitters': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+
+  '@tsparticles/plugin-emitters-shape-path@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-emitters': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
+
+  '@tsparticles/plugin-emitters-shape-polygon@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-emitters@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)))':
     dependencies:
       '@tsparticles/engine': 4.2.1
       '@tsparticles/plugin-emitters': 4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))
@@ -4475,6 +5208,18 @@ snapshots:
     optionalDependencies:
       '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
 
+  '@tsparticles/plugin-export-image@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-export-json@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-export-video@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/plugin-hex-color@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
@@ -4483,7 +5228,36 @@ snapshots:
     dependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/plugin-hsv-color@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-hwb-color@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-infection@4.2.1(@tsparticles/engine@4.2.1)(@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1))':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/plugin-interactivity': 4.2.1(@tsparticles/engine@4.2.1)
+
   '@tsparticles/plugin-interactivity@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-lab-color@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-lch-color@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-manual-particles@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-motion@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -4491,11 +5265,64 @@ snapshots:
     dependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/plugin-named-color@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-oklab-color@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-oklch-color@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-poisson-disc@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-polygon-mask@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-responsive@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/plugin-rgb-color@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/plugin-sounds@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-themes@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-trail@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/plugin-zoom@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-arrow@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-cards@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/path-utils': 4.2.1(@tsparticles/engine@4.2.1)
+
   '@tsparticles/shape-circle@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-cog@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -4504,7 +5331,15 @@ snapshots:
       '@tsparticles/canvas-utils': 4.2.1(@tsparticles/engine@4.2.1)
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/shape-heart@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/shape-image@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-infinity@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -4512,11 +5347,40 @@ snapshots:
     dependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/shape-matrix@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-path@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+      '@tsparticles/path-utils': 4.2.1(@tsparticles/engine@4.2.1)
+
   '@tsparticles/shape-polygon@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
 
+  '@tsparticles/shape-ribbon@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-rounded-polygon@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-rounded-rect@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-spiral@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
   '@tsparticles/shape-square@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/shape-squircle@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/engine': 4.2.1
 
@@ -4528,6 +5392,8 @@ snapshots:
     dependencies:
       '@tsparticles/canvas-utils': 4.2.1(@tsparticles/engine@4.2.1)
       '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/simplex-noise@4.2.1': {}
 
   '@tsparticles/slim@4.2.1':
     dependencies:
@@ -4560,8 +5426,15 @@ snapshots:
       '@tsparticles/updater-paint': 4.2.1(@tsparticles/engine@4.2.1)
       '@tsparticles/updater-rotate': 4.2.1(@tsparticles/engine@4.2.1)
 
+  '@tsparticles/smooth-value-noise@4.2.1': {}
+
   '@tsparticles/updater-destroy@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/updater-gradient@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
+      '@tsparticles/animation-utils': 4.2.1(@tsparticles/engine@4.2.1)
       '@tsparticles/engine': 4.2.1
 
   '@tsparticles/updater-life@4.2.1(@tsparticles/engine@4.2.1)':
@@ -4571,6 +5444,10 @@ snapshots:
   '@tsparticles/updater-opacity@4.2.1(@tsparticles/engine@4.2.1)':
     dependencies:
       '@tsparticles/animation-utils': 4.2.1(@tsparticles/engine@4.2.1)
+      '@tsparticles/engine': 4.2.1
+
+  '@tsparticles/updater-orbit@4.2.1(@tsparticles/engine@4.2.1)':
+    dependencies:
       '@tsparticles/engine': 4.2.1
 
   '@tsparticles/updater-out-modes@4.2.1(@tsparticles/engine@4.2.1)':
