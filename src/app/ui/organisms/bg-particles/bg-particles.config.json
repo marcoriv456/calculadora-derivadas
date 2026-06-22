@@ -1,0 +1,528 @@
+{
+  "autoPlay": true,
+  "detectRetina": true,
+  "fpsLimit": 60,
+  "pauseOnBlur": true,
+  "pauseOnOutsideViewport": true,
+  "fullScreen": {
+    "enable": false,
+    "zIndex": 0
+  },
+  "background": {
+    "color": {
+      "value": "#f7f7f7"
+    }
+  },
+  "interactivity": {
+    "detectsOn": "window",
+    "events": {
+      "onHover": {
+        "enable": true,
+        "mode": "parallax"
+      },
+      "onClick": {
+        "enable": false
+      },
+      "resize": {
+        "enable": true
+      }
+    },
+    "modes": {
+      "parallax": {
+        "enable": true,
+        "force": 42,
+        "smooth": 12
+      }
+    }
+  },
+  "particles": {
+    "number": {
+      "value": 0
+    },
+    "move": {
+      "enable": false
+    },
+    "links": {
+      "enable": false
+    },
+    "collisions": {
+      "enable": false
+    },
+    "color": {
+      "value": "#111111"
+    },
+    "opacity": {
+      "value": 1
+    },
+    "size": {
+      "value": 18
+    },
+    "rotate": {
+      "value": 0,
+      "animation": {
+        "enable": false
+      }
+    },
+    "shape": {
+      "type": "character",
+      "options": {
+        "character": {
+          "value": "0",
+          "font": "Inter, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+          "style": "",
+          "weight": "600"
+        }
+      }
+    }
+  },
+  "manualParticles": [
+    {
+      "position": { "x": 6, "y": 12 },
+      "options": {
+        "size": { "value": 18 },
+        "rotate": { "value": -12 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "7"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 18, "y": 8 },
+      "options": {
+        "size": { "value": 14 },
+        "rotate": { "value": 9 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "3"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 31, "y": 16 },
+      "options": {
+        "size": { "value": 20 },
+        "rotate": { "value": -6 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 47, "y": 10 },
+      "options": {
+        "size": { "value": 15 },
+        "rotate": { "value": 14 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "9"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 62, "y": 18 },
+      "options": {
+        "size": { "value": 22 },
+        "rotate": { "value": -18 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 78, "y": 9 },
+      "options": {
+        "size": { "value": 16 },
+        "rotate": { "value": 7 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "0"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 92, "y": 15 },
+      "options": {
+        "size": { "value": 19 },
+        "rotate": { "value": -10 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "8"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 11, "y": 31 },
+      "options": {
+        "size": { "value": 21 },
+        "rotate": { "value": 16 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 25, "y": 27 },
+      "options": {
+        "size": { "value": 15 },
+        "rotate": { "value": -8 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "6"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 40, "y": 34 },
+      "options": {
+        "size": { "value": 18 },
+        "rotate": { "value": 11 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "5"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 57, "y": 29 },
+      "options": {
+        "size": { "value": 24 },
+        "rotate": { "value": -15 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "3"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 73, "y": 36 },
+      "options": {
+        "size": { "value": 17 },
+        "rotate": { "value": 6 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "9"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 88, "y": 30 },
+      "options": {
+        "size": { "value": 20 },
+        "rotate": { "value": -11 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 5, "y": 52 },
+      "options": {
+        "size": { "value": 16 },
+        "rotate": { "value": 8 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 20, "y": 48 },
+      "options": {
+        "size": { "value": 23 },
+        "rotate": { "value": -17 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "8"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 35, "y": 57 },
+      "options": {
+        "size": { "value": 18 },
+        "rotate": { "value": 12 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "0"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 51, "y": 50 },
+      "options": {
+        "size": { "value": 15 },
+        "rotate": { "value": -5 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "7"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 67, "y": 59 },
+      "options": {
+        "size": { "value": 22 },
+        "rotate": { "value": 18 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 84, "y": 51 },
+      "options": {
+        "size": { "value": 17 },
+        "rotate": { "value": -9 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "6"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 96, "y": 56 },
+      "options": {
+        "size": { "value": 14 },
+        "rotate": { "value": 10 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "5"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 13, "y": 72 },
+      "options": {
+        "size": { "value": 19 },
+        "rotate": { "value": -14 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 29, "y": 80 },
+      "options": {
+        "size": { "value": 22 },
+        "rotate": { "value": 7 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "9"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 44, "y": 70 },
+      "options": {
+        "size": { "value": 16 },
+        "rotate": { "value": -10 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "3"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 60, "y": 78 },
+      "options": {
+        "size": { "value": 20 },
+        "rotate": { "value": 15 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "8"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 76, "y": 70 },
+      "options": {
+        "size": { "value": 15 },
+        "rotate": { "value": -6 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "4"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 91, "y": 82 },
+      "options": {
+        "size": { "value": 21 },
+        "rotate": { "value": 13 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "0"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 8, "y": 92 },
+      "options": {
+        "size": { "value": 15 },
+        "rotate": { "value": 5 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "6"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 22, "y": 90 },
+      "options": {
+        "size": { "value": 18 },
+        "rotate": { "value": -11 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 39, "y": 94 },
+      "options": {
+        "size": { "value": 14 },
+        "rotate": { "value": 16 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "7"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 56, "y": 90 },
+      "options": {
+        "size": { "value": 19 },
+        "rotate": { "value": -7 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "5"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 72, "y": 94 },
+      "options": {
+        "size": { "value": 15 },
+        "rotate": { "value": 9 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "1"
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": { "x": 89, "y": 91 },
+      "options": {
+        "size": { "value": 18 },
+        "rotate": { "value": -15 },
+        "shape": {
+          "options": {
+            "character": {
+              "value": "3"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
