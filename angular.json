@@ -41,11 +41,6 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              },
-              {
-                "glob": "**/*",
-                "input": "node_modules/mathlive/fonts",
-                "output": "assets/mathlive/fonts"
               }
             ],
             "styles": ["src/styles.css"]
