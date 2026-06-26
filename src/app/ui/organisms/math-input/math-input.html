@@ -1,14 +1,44 @@
-<math-field
-  class="w-100 text-fg"
-  style="
-    background: #3e3e3e;
-    width: 100%;
-    border: solid 1px #8e8e8e;
-    color: #f7f7f7;
-    border-radius: 6px;
-  "
->
-  <!-- --primary: #f7f7f7 !important; -->
-  hola
-</math-field>
-<div class="absolute bg-surface w-full h-full"></div>
+<section class="calculator" aria-label="Calculadora de derivadas">
+  <label class="calculator__label" for="function-input">
+    Funcion
+  </label>
+
+  <math-field
+    #functionField
+    id="function-input"
+    class="math-field"
+    aria-label="Funcion para derivar"
+    (input)="handleInput()"
+  ></math-field>
+
+  <button
+    class="calculate-button"
+    type="button"
+    [disabled]="!isMathLiveReady() || isCalculating()"
+    (click)="derive()"
+  >
+    @if (isCalculating()) {
+      Derivando...
+    } @else {
+      Derivar
+    }
+  </button>
+
+  @if (errorMessage(); as error) {
+    <p class="error-message" role="alert">
+      {{ error }}
+    </p>
+  }
+
+  @if (resultLatex(); as result) {
+    <section class="result" aria-live="polite">
+      <span class="result__label">Resultado</span>
+      <math-field
+        class="math-field math-field--result"
+        readonly
+        [value]="result"
+        aria-label="Resultado de la derivada"
+      ></math-field>
+    </section>
+  }
+</section>

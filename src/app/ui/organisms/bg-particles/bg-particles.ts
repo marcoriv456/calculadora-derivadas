@@ -1,6 +1,5 @@
 import { afterNextRender, Component, DestroyRef, inject, signal } from '@angular/core';
-import { loadAll } from '@tsparticles/all';
-import { Container, ISourceOptions, tsParticles } from '@tsparticles/engine';
+import type { Container, ISourceOptions } from '@tsparticles/engine';
 import ParticlesConfig from './bg-particles.config.json';
 
 @Component({
@@ -16,16 +15,22 @@ export class BgParticles {
 
   private container: Container | undefined;
 
-  //TODO: add ts particles with imported json config
-
   constructor() {
     afterNextRender(async () => {
+      if (!('OffscreenCanvas' in globalThis)) {
+        return;
+      }
+
+      const [{ loadAll }, { tsParticles }] = await Promise.all([
+        import('@tsparticles/all'),
+        import('@tsparticles/engine'),
+      ]);
+
       await loadAll(tsParticles);
       this.container = await tsParticles.load({
         id: this.particleContainerId(),
         options: this.options,
       });
-      console.log('options loaded');
     });
 
     this.destroyRef.onDestroy(() => {
