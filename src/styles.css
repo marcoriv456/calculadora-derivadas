@@ -1,8 +1,25 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 @import 'mathlive/fonts.css';
 @import 'tailwindcss';
 
 @theme {
   --color-bg: #111;
-  --color-surface: #2e2e2e;
+  --color-surface: #4e4e4e;
+  --color-fg: #f7f7f7;
+
+  --font-tinos: 'Tinos', sans-serif;
+  --font-ebgaramond: 'EB Garamond', sans-serif;
+}
+
+:root {
+  --caret-color: #f7f7f7;
+  --latex-color: red;
+
+  --keyboard-accent-color: #f7f7f7;
+  --primary: #f7f7f7 !important;
+}
+
+math-field.derivative-input {
+  all: revert-layer;
 }

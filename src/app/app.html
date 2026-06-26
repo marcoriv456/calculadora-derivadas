@@ -1,7 +1,14 @@
 <div class="bg-bg w-full h-full absolute"></div>
 <app-bg-particles></app-bg-particles>
-<div>
-  <h1>Calculadora de derivadas</h1>
-  <p>todas las</p>
+<div
+  class="flex flex-col gap-5 items-center absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+>
+  <div class="flex gap-10 items-center">
+    <img src="/derivative.svg" class="w-30 h-30" alt="" />
+    <div class="text-fg flex flex-col gap-2">
+      <h1 class="font-ebgaramond text-5xl">Calculadora de derivadas</h1>
+      <p class="text-lg font-tinos">Inserta tu operación y recibe un resultado al instante.</p>
+    </div>
+  </div>
+  <app-math-input class="relative block w-100"></app-math-input>
 </div>
-<app-math-input class="block bg-white"></app-math-input>
