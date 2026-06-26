@@ -19,6 +19,7 @@
     "@angular/router": "^21.2.0",
     "@tsparticles/all": "^4.2.1",
     "@tsparticles/engine": "^4.2.1",
+    "mathlive": "^0.110.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
