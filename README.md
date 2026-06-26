@@ -1,59 +1,78 @@
-# DerivativesFront
+# Calculadora de derivadas
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.2.
+Pequena app en Angular para escribir una expresion matematica, leerla como LaTeX y calcular su derivada simbolica.
 
-## Development server
+La idea principal es separar bien las responsabilidades:
 
-To start a local development server, run:
-
-```bash
-ng serve
+```text
+MathLive input
+  -> LaTeX escrito por el usuario
+  -> DerivativeEngineService
+  -> @cortex-js/compute-engine
+  -> LaTeX con la derivada
+  -> MathLive readonly result
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Que usa
 
-## Code scaffolding
+- **Angular 21**: framework principal de la app. Se usa con componentes standalone y signals para manejar estado simple de UI.
+- **MathLive**: renderiza el `<math-field>`, o sea el input visual donde el usuario escribe matematicas de forma comoda.
+- **@cortex-js/compute-engine**: interpreta el LaTeX como una expresion matematica real y calcula la derivada.
+- **tsParticles**: dibuja el fondo animado de numeros.
+- **Tailwind CSS**: ayuda con estilos rapidos en la estructura principal.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Por que estas librerias
 
-```bash
-ng generate component component-name
+**MathLive + Compute Engine** funcionan bien juntos porque resuelven dos problemas distintos:
+
+- MathLive es para la experiencia de escritura: teclado matematico, fracciones, potencias, simbolos, etc.
+- Compute Engine es para la parte matematica: parsear, simplificar y derivar expresiones.
+
+Manipular el LaTeX como texto seria fragil. Con Compute Engine, la expresion se convierte en una representacion semantica antes de operar sobre ella.
+
+Angular encaja bien aqui porque la app tiene piezas claras: UI, servicios, tipos y utilidades. Eso permite mantener la logica matematica fuera del componente visual.
+
+## Estructura principal
+
+```text
+src/app/core/service
+  derivative-engine.service.ts
+
+src/app/core/type
+  derivative-result.ts
+
+src/app/core/util
+  latex.util.ts
+
+src/app/ui/organisms
+  math-input
+  bg-particles
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+El componente `math-input` se encarga de leer el valor del `<math-field>`, llamar al servicio y mostrar el resultado. El servicio `DerivativeEngineService` contiene la logica de calculo.
+
+## Comandos
+
+Instalar dependencias:
 
 ```bash
-ng generate --help
+pnpm install
 ```
 
-## Building
-
-To build the project run:
+Correr en desarrollo:
 
 ```bash
-ng build
+pnpm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Compilar:
 
 ```bash
-ng test
+pnpm build
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+Ejecutar tests:
 
 ```bash
-ng e2e
+pnpm test --watch=false
 ```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
